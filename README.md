@@ -1,4 +1,4 @@
-# 💫 About Me:
+#  About Me:
 Hey, I'm Navya 👋<br><br>🎓 First-year Quantum Computing student<br>💻 Exploring C++, Python & Web Development<br>🚀 Interested in Quantum Computing, AI/ML, Robotics & Space Tech<br>🛠️ Currently working on projects and learning by building
 
 
